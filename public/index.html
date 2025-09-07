@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book of Mormon – Verse Finder</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Book of Mormon – Verse Finder</h1>
+        <p class="tagline">
+          Type a topic or keyword (e.g., "faith", "joy", "service").
+        </p>
+      </header>
+
+      <form id="searchForm" autocomplete="off">
+        <label for="keyword" class="sr-only">Keyword</label>
+        <input
+          id="keyword"
+          name="keyword"
+          type="text"
+          placeholder="Enter a topic…"
+          required
+        />
+        <button type="submit" id="searchBtn">Find Verse</button>
+      </form>
+
+      <section id="result" class="card hidden">
+        <div class="ref" id="ref"></div>
+        <blockquote id="text"></blockquote>
+        <a
+          id="sourceLink"
+          class="source"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Open full chapter</a>
+      </section>
+
+      <footer>
+        <button id="randomBtn" class="linky">Or surprise me</button>
+      </footer>
+    </main>
+
+    <!-- Load your JS file -->
+    <script src="./app.js" defer></script>
+  </body>
+</html>
